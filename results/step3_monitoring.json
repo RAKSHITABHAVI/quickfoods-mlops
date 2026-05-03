@@ -1,0 +1,23 @@
+{
+  "total_predictions": 15,
+  "mean_prediction": 50.0,
+  "drift_detected": true,
+  "alerts": [
+    {
+      "feature": "model_params_millions",
+      "train_mean": 2000,
+      "live_mean": 5000,
+      "shift": 3000,
+      "threshold": 500,
+      "status": "ALERT"
+    },
+    {
+      "feature": "queue_depth",
+      "train_mean": 6,
+      "live_mean": 10,
+      "shift": 4,
+      "threshold": 5,
+      "status": "OK"
+    }
+  ]
+}
